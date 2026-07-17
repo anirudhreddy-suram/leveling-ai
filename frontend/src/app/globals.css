@@ -1,0 +1,268 @@
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --border: #222;
+  --border2: #333;
+  --muted: rgba(255, 255, 255, 0.12);
+  --muted2: rgba(255, 255, 255, 0.08);
+  --danger: #5a1a1a;
+  --dangerBorder: #7a2222;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- App UI (simple, no component library) ---------- */
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 18px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.subtitle {
+  opacity: 0.85;
+  margin-top: 6px;
+}
+
+.grid {
+  margin-top: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.label {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.input,
+.textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border2);
+  background: transparent;
+  color: var(--foreground);
+  outline: none;
+}
+
+.textarea {
+  resize: vertical;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border2);
+  background: transparent;
+  color: var(--foreground);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btnPrimary {
+  background: #fff;
+  color: #000;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid var(--border2);
+  opacity: 0.95;
+}
+
+.errorBox {
+  padding: 12px;
+  border: 1px solid var(--dangerBorder);
+  border-radius: 10px;
+  background: rgba(255, 0, 0, 0.06);
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #070707;
+  overflow: hidden;
+}
+
+.cardHeader {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cardBody {
+  padding: 12px;
+}
+
+.jobsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 900px) {
+  .jobsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.jobItem {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #0b0b0b;
+  padding: 12px;
+}
+
+.jobMeta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.muted {
+  opacity: 0.8;
+}
+
+.code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 12px;
+  opacity: 0.95;
+  word-break: break-all;
+}
+
+.uploadBox {
+  border: 1px dashed var(--border2);
+  border-radius: 12px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.uploadLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fileName {
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.small {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.hiddenFile {
+  display: none;
+}
+
+/* Results Matrix */
+.matrixWrap {
+  margin-top: 16px;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.matrixMinWidth {
+  min-width: 980px;
+}
+
+.matrixHeaderRow {
+  display: grid;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  background: #070707;
+}
+
+.matrixRow {
+  display: grid;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid #111;
+}
+
+.cellBlock {
+  border: 1px solid var(--border2);
+  border-radius: 10px;
+  padding: 12px;
+  background: #0b0b0b;
+}
+
+.cellTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cellTitle {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.cellText {
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.9;
+  white-space: pre-wrap;
+}
+
+.cellExample {
+  border-top: 1px solid #222;
+  padding-top: 8px;
+}
+
+.cellExampleTitle {
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.cellExampleText {
+  font-size: 13px;
+  opacity: 0.9;
+  white-space: pre-wrap;
+}
